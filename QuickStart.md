@@ -111,12 +111,10 @@ private void processMarketDataRequest(MessageParser parser) throws IOException {
 Parser supports all commonly used data types in FIX protocol. Enumerated FIX types can be mapped to Java enums.
 
 ### Next steps ###
+  * [Session Schedule](SessionSchedule)
+  * [Message Logging](MessageLogging)
+  * [Message Store](MessageStore)
+  * [Writing a FIX Server](FixServer)
+  * [Dealing with message gaps](MessageGaps)
+  * [Back to Home page](Home)
 
-  * SessionSchedule
-  * MessageLogging
-  * MessageStore
-  * FixServer
-  * MessageGaps
-
----
-Missing something? Ask us a question
