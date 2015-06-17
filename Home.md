@@ -1,6 +1,6 @@
 # What is F1X #
 
-F1X is open source implementation of FIX Protocol in Java.
+![](https://github.com/andymalakov/f1x/wiki/logo.png) F1X is open source implementation of FIX Protocol in Java.
 
 ## Why ##
 
