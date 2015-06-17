@@ -22,12 +22,12 @@ Read [Quick Start](QuickStart.md) and [FAQ](FAQ.md) pages.
 
 Advanced topics:
 
-  * [Session Schedule](SessionSchedule.md)
-  * [Message Logging](MessageLogging.md)
-  * [Message Store](MessageStore.md)
-  * [Writing a FIX Server](FixServer.md)
-  * [Dealing with message gaps](MessageGaps.md)
-  * [Performance](Performance.md)
+  * [Session Schedule](SessionSchedule)
+  * [Message Logging](MessageLogging)
+  * [Message Store](MessageStore)
+  * [Writing a FIX Server](FixServer)
+  * [Dealing with message gaps](MessageGaps)
+  * [Performance](Performance)
 
 ## Download ##
 
