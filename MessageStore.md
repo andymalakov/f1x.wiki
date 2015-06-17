@@ -19,4 +19,4 @@ You can implement your own FIX Session schedule using interface `org.f1x.store.M
 ---
 
 
-[Back to Quick Start](QuickStart.md)
+[Back to Quick Start](QuickStart)

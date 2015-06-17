@@ -23,4 +23,4 @@ You can implement your own FIX Session schedule using interface `org.f1x.v1.sche
 
 ---
 
-[Back to Quick Start](QuickStart.md)
+[Back to Quick Start](QuickStart)

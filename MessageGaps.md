@@ -32,4 +32,4 @@ protected void processInboundAppMessage(CharSequence msgType, int msgSeqNum, boo
 ---
 
 
-[Back to Quick Start](QuickStart.md)
+[Back to Quick Start](QuickStart)

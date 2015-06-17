@@ -35,4 +35,4 @@ Custom implementations should implement interfaces `MessageLog` and `MessageLogF
 
 ---
 
-[Back to Quick Start](QuickStart.md)
+[Back to Quick Start](QuickStart)

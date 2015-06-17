@@ -11,14 +11,14 @@ Authors of F1X have been using QuickFIX/J for many years. Unfortunately QuickFIX
 
 F1X is:
   * **Garbage-free**. API and implementation provide alloc-free FIX messaging.
-  * **Fast** (message encoding/decoding is 10x / 6x [faster](Performance.md) than QuickFIX/J). For example: NewOrderSingle(D) message encoding takes about 500 nanoseconds, decoding takes around 210 nanoseconds.
+  * **Fast** (message encoding/decoding is 10x / 6x [faster](Performance) than QuickFIX/J). For example: NewOrderSingle(D) message encoding takes about 500 nanoseconds, decoding takes around 210 nanoseconds.
   * Supports FIX protocol version 4.1 ... 4.4 (5.0 in near term plans).
   * Multiple FIX sessions with different FIX dialects can be hosted in a single JVM.
 
 
 ## Documentation ##
 
-Read [Quick Start](QuickStart.md) and [FAQ](FAQ.md) pages.
+Read [Quick Start](QuickStart) and [FAQ](FAQ) pages.
 
 Advanced topics:
 
