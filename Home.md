@@ -31,7 +31,7 @@ Advanced topics:
 
 ## Download ##
 
-Please download project sources and build them using provided Ant / Maven / Grail scripts.
+Please download project sources and build them using provided Ant / Maven / Gradle scripts.
 
 ## Third party dependency ##
 
