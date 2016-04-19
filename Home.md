@@ -1,3 +1,5 @@
+This project is getting deprecated in favor of [eFix](https://github.com/artyomkorzun/efix)
+
 # What is F1X #
 
 ![](https://github.com/andymalakov/f1x/wiki/logo.png) F1X is open source implementation of FIX Protocol in Java.
